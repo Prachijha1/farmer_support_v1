@@ -1,0 +1,9 @@
+python-dotenv
+langchain-openai
+openai
+imageio-ffmpeg
+langchain-core
+langgraph
+pydantic
+streamlit>=1.43
+pymupdf

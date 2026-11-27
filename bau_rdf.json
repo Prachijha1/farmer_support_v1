@@ -1,0 +1,19 @@
+{
+  "paddy": {
+    "default": "improved_or_hybrid",
+    "rates": {
+      "improved_or_hybrid": {"N": 100, "P": 40, "K": 20, "label": "उन्नत या संकर धान", "source": "bau_data1.pdf, पृ. 3"},
+      "upland_early": {"N": 80, "P": 40, "K": 20, "label": "ऊपरी ज़मीन में जल्दी पकने वाला धान", "source": "bau_data1.pdf, पृ. 3"},
+      "direct_seeded_improved": {"N": 120, "P": 60, "K": 40, "label": "सीधी बुआई वाला उन्नत या संकर धान", "source": "bau_data1.pdf, पृ. 5"},
+      "direct_seeded_aromatic": {"N": 80, "P": 40, "K": 20, "label": "सीधी बुआई वाला बौना सुगंधित धान", "source": "bau_data1.pdf, पृ. 5"}
+    }
+  },
+  "wheat": {
+    "default": "irrigated_timely",
+    "rates": {
+      "irrigated_timely": {"N": 150, "P": 60, "K": 40, "label": "सिंचित, समय पर बोया गेहूँ", "source": "bau_data1.pdf, पृ. 7"},
+      "irrigated_late": {"N": 120, "P": 40, "K": 20, "label": "सिंचित, देर से बोया गेहूँ", "source": "bau_data1.pdf, पृ. 7"},
+      "rainfed": {"N": 60, "P": 30, "K": 20, "label": "असिंचित गेहूँ", "source": "bau_data1.pdf, पृ. 7"}
+    }
+  }
+}
